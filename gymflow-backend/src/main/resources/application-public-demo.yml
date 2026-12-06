@@ -7,9 +7,9 @@ server:
   port: ${PORT:8080}
 springdoc:
   swagger-ui:
-    enabled: false
+    enabled: true
   api-docs:
-    enabled: false
+    enabled: true
 management:
   endpoints:
     web:
